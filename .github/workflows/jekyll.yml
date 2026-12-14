@@ -39,7 +39,9 @@ jobs:
           bundler-cache: true # runs 'bundle install' and caches installed gems automatically
           cache-version: 0 # Increment this number if you need to re-download cached gems
       - name: Use ImageMagick
-        uses: mfinelli/setup-imagemagick@v7
+        run: |
+          sudo NEEDRESTART_SUSPEND=1 apt-get install -y --no-install-recommends imagemagick
+          magick -version
       - name: Setup Pages
         id: pages
         uses: actions/configure-pages@v5

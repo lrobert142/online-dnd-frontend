@@ -39,7 +39,7 @@ jobs:
           bundler-cache: true # runs 'bundle install' and caches installed gems automatically
           cache-version: 0 # Increment this number if you need to re-download cached gems
       - name: Use ImageMagick
-        uses: mfinelli/setup-imagemagick@v8
+        uses: mfinelli/setup-imagemagick@v7
       - name: Setup Pages
         id: pages
         uses: actions/configure-pages@v5
